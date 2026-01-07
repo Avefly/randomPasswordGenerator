@@ -35,6 +35,7 @@ generateBtnEl.addEventListener("click", function(){
 
 pwdOneEl.addEventListener("click", function() {
     navigator.clipboard.writeText(pwdOneEl.innerText)
+    // copies the text but doesnt have any alert to let the user know
 })
 
 pwdTwoEl.addEventListener("click", function() {
