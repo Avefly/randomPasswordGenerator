@@ -4,6 +4,14 @@ body {
     margin: 40px;
 }
 
+h1 {
+    margin: 0px;
+}
+
+p {
+    margin: 12px 0px;
+}
+
 .card {
     background-color: #1E2836;
     padding: 60px 40px;
@@ -30,10 +38,11 @@ span {
 .generateBtn {
     border-radius: 5px;
     border: none;
-    padding: 5px 7px;
+    padding: 5px 8px;
     background-color: #8B5DF6;
     color: inherit;
     font-family: inherit;
+    text-align: center;
 }
 
 .passwordBtn {
@@ -44,4 +53,6 @@ span {
     background-color: #273548;
     border-radius: 5px;
     border: none;
+    width: 50%;
+    height: 25px;
 }
